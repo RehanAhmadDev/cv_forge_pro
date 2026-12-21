@@ -1,5 +1,7 @@
 # CV Forge Pro
 
+[![Flutter tests](https://github.com/RehanAhmadDev/cv_forge_pro/actions/workflows/flutter-tests.yml/badge.svg)](https://github.com/RehanAhmadDev/cv_forge_pro/actions/workflows/flutter-tests.yml)
+
 **Résumé builder** &nbsp; / &nbsp; Flutter · Dart · PDF · Printing
 
 Build a résumé from education, experience and project entries, select a layout and generate a PDF.
