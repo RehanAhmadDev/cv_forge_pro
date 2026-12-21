@@ -1,17 +1,36 @@
-# cv_forge
+# CV Forge Pro
 
-A new Flutter project.
+**Résumé builder** &nbsp; / &nbsp; Flutter · Dart · PDF · Printing
 
-## Getting Started
+Build a résumé from education, experience and project entries, select a layout and generate a PDF.
 
-This project is a starting point for a Flutter application.
+## Code walkthrough
 
-A few resources to get you started if this is your first Flutter project:
+**How do editable entries become a printable résumé?**
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+1. [Capture form input](lib/features/resume_builder/presentation/resume_form_screen.dart)
+2. [Inspect draft serialization](lib/features/resume_builder/data/resume_model.dart)
+3. [Review PDF layout logic](lib/features/resume_builder/domain/pdf_generator.dart)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Run locally
+
+Use a Flutter SDK with Dart 3.11 or a compatible later 3.x release. Connect an Android device or start an emulator.
+
+```sh
+git clone https://github.com/RehanAhmadDev/cv_forge_pro.git
+cd cv_forge_pro
+flutter pub get
+flutter run
+```
+
+## Verification
+
+The tests cover experience serialization and missing education fields. Try a long job description and a blank grade in a sample résumé, then inspect line wraps and page breaks in the PDF.
+
+[Read the test cases](test/widget_test.dart)
+
+```sh
+flutter test test/widget_test.dart
+```
+
+[More projects by Rehan Ahmad](https://github.com/RehanAhmadDev)
