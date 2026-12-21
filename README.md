@@ -4,6 +4,10 @@
 
 Build a résumé from education, experience and project entries, select a layout and generate a PDF.
 
+<img src="./docs/workflow.svg" width="640" alt="Turning education, experience and projects into a PDF résumé">
+
+*Illustrated workflow with sample data.*
+
 ## Code walkthrough
 
 **How do editable entries become a printable résumé?**
